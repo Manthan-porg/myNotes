@@ -1,0 +1,33 @@
+# Grocery List
+
+- [ ] Sugar -> 3kg 
+- [ ] Chana -> 500gm
+- [ ] TuarDal -> 1kg
+- [ ] Rice -> 15kg
+- [ ] Sarso Tel -> 3l
+- [ ] Mitha Tel -> 2l
+- [ ] Jeera -> 100gm
+- [ ] Kali Mirch -> 100gm
+- [ ] Garam masala -> 1Packet
+- [ ] Detergent -> 1kg
+- [ ] Cloths Soap -> 5
+- [ ] Dishes Soap -> 4
+- [ ] Dove Soap -> 1
+- [ ] Shampoo -> 1
+- [ ] Hand Wash -> 1
+- [ ] Surfexcel -> 500gm
+- [ ] Phenail -> 1
+- [ ] Haldi -> 200gm
+- [ ] Mirch -> 200gm
+- [ ] Biscute -> 1
+- [ ] Sev -> 1
+- [ ]  
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
